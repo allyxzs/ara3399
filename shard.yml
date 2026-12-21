@@ -1,0 +1,10 @@
+name: ara3399
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Living Math & Patterns Hub — searchable catalog of the 99 ARA 33xx living-math agents with live links (ARA 3399, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3399:
+    main: src/main.cr
